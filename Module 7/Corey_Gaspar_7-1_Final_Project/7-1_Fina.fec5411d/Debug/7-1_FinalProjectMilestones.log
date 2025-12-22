@@ -1,0 +1,13 @@
+﻿  SceneManager.cpp
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(234,16): warning C4018: '<': signed/unsigned mismatch
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(421,27): warning C4305: '=': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(638,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(638,24): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(638,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(668,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(668,24): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(668,17): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(869,31): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(869,24): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Source\SceneManager.cpp(869,17): warning C4305: 'argument': truncation from 'double' to 'float'
+  7-1_FinalProjectMilestones.vcxproj -> C:\CS330Content\CS330Content\Projects\7-1_Final_Project_Milestones\Debug\7-1_FinalProjectMilestones.exe
