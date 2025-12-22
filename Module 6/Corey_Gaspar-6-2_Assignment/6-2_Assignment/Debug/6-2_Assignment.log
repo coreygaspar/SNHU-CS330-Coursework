@@ -1,0 +1,4 @@
+﻿  SceneManager.cpp
+C:\CS330Content\CS330Content\Projects\6-2_Assignment\Source\SceneManager.cpp(68,16): warning C4018: '<': signed/unsigned mismatch
+C:\CS330Content\CS330Content\Projects\6-2_Assignment\Source\SceneManager.cpp(207,27): warning C4305: '=': truncation from 'double' to 'float'
+  6-2_Assignment.vcxproj -> C:\CS330Content\CS330Content\Projects\6-2_Assignment\Debug\6-2_Assignment.exe
